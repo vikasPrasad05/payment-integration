@@ -37,7 +37,7 @@ function SuccessPageContent() {
           <span className="text-xs font-mono text-emerald-400 uppercase tracking-widest font-semibold flex items-center justify-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5" /> Payment Successful
           </span>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-neutral-100">Welcome to GETLead!</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-neutral-100">Welcome to MakeLead!</h1>
           <p className="text-sm text-neutral-400 max-w-xs mx-auto leading-relaxed">
             Your transaction has been securely verified and recorded. You are now a lifetime member.
           </p>

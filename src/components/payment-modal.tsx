@@ -108,7 +108,7 @@ export default function PaymentModal({ isOpen, onClose }: PaymentModalProps) {
         key: keyId,
         amount: amount,
         currency: currency,
-        name: 'GETLead',
+        name: 'MakeLead',
         description: 'Exclusive Premium Membership',
         image: '/logo.png', // Add a fallback if needed
         order_id: orderId,
@@ -145,7 +145,7 @@ export default function PaymentModal({ isOpen, onClose }: PaymentModalProps) {
           contact: formData.mobile,
         },
         notes: {
-          address: 'GETLead HQ',
+          address: 'MakeLead HQ',
         },
         theme: {
           color: '#6366f1', // Indigo
@@ -208,7 +208,7 @@ export default function PaymentModal({ isOpen, onClose }: PaymentModalProps) {
             <div className="flex items-center justify-between p-6 pb-4 border-b border-neutral-800/60 relative">
               <div>
                 <h3 className="text-xl font-semibold text-neutral-100 flex items-center gap-2">
-                  Join GETLead <span className="text-xs bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-mono">v1.0</span>
+                  Join MakeLead <span className="text-xs bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-mono">v1.0</span>
                 </h3>
                 <p className="text-sm text-neutral-400 mt-1">Get instant premium access for just ₹39</p>
               </div>
